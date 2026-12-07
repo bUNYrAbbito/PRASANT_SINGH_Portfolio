@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { Expand, X } from "lucide-react";
+import { Eye, X } from "lucide-react";
 
 import type { EducationCertificate, EducationItem } from "@/data/education";
 
@@ -67,43 +67,18 @@ export function EducationCard({
           </div>
         ) : null}
         {certificates?.length ? (
-          <div
-            className={`mt-5 grid gap-4 border-t border-terminal-border pt-5 ${
-              certificates.length > 1 ? "sm:grid-cols-2" : "max-w-md"
-            }`}
-          >
+          <div className="mt-5 flex flex-wrap gap-3 border-t border-terminal-border pt-4">
             {certificates.map((cert) => (
               <button
                 key={cert.image}
                 type="button"
                 onClick={() => setSelectedCert(cert)}
-                className="group flex flex-col border border-terminal-border bg-terminal-bg text-left transition-colors hover:border-terminal-signal"
+                className="inline-flex items-center gap-2 border border-terminal-border bg-terminal-bg px-3 py-2 font-mono text-xs uppercase text-terminal-text transition-colors hover:border-terminal-signal hover:text-terminal-signal"
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden border-b border-terminal-border bg-black">
-                  <Image
-                    src={cert.image}
-                    alt={`${cert.title} certificate by ${cert.issuer}`}
-                    fill
-                    className="object-contain p-2 transition-transform duration-300 group-hover:scale-[1.02]"
-                    sizes="(min-width: 768px) 420px, 100vw"
-                  />
-                </div>
-                <div className="flex items-center justify-between gap-3 p-3">
-                  <div className="min-w-0">
-                    <p className="truncate font-mono text-xs font-bold uppercase text-terminal-text">
-                      {cert.title}
-                    </p>
-                    <p className="mt-1 truncate font-mono text-[11px] text-terminal-dim">
-                      {cert.issuer}
-                      {cert.issued ? ` • ${cert.issued}` : ""}
-                      {cert.credentialId ? ` • ID: ${cert.credentialId}` : ""}
-                    </p>
-                  </div>
-                  <span className="inline-flex shrink-0 items-center gap-1 border border-terminal-border px-2 py-1 font-mono text-[10px] uppercase text-terminal-signal group-hover:border-terminal-signal">
-                    <Expand size={12} aria-hidden />
-                    VIEW
-                  </span>
-                </div>
+                <Eye size={14} className="text-terminal-signal" aria-hidden />
+                <span>
+                  [ VIEW: {cert.title} ]
+                </span>
               </button>
             ))}
           </div>
