@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Prasant Singh">
+  <rect width="120" height="120" fill="#050505"/>
+  <rect x="10" y="10" width="100" height="100" fill="none" stroke="#FF3D00" stroke-width="6"/>
+  <path d="M34 28h32c14 0 22 8 22 20s-8 20-22 20H48v24H34V28Zm14 12v16h17c6 0 10-3 10-8s-4-8-10-8H48Z" fill="#f7f7f7"/>
+  <path d="M24 100h72" stroke="#FF3D00" stroke-width="6" stroke-linecap="square"/>
+</svg>

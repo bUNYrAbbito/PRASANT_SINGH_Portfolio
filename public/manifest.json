@@ -1,0 +1,18 @@
+{
+  "name": "Prasant Singh Portfolio",
+  "short_name": "Prasant",
+  "description": "Python Developer and AI/ML Engineer portfolio for Prasant Singh.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#FF3D00",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "120x120",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
