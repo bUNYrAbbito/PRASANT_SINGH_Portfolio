@@ -69,6 +69,21 @@ describe("Portfolio requirements", () => {
       subHeader: "Bachelor of Technology (B.Tech) in Artificial Intelligence",
       duration: expect.any(String),
     });
+    expect(education.map((item) => item.schoolName)).toEqual([
+      "Noida Institute of Engineering and Technology",
+      "HCL GUVI",
+      "Apna College",
+      "Other Certifications",
+    ]);
+    expect(education[0].certificates).toBeUndefined();
+    for (const item of education.slice(1)) {
+      expect(item.certificates?.length).toBeGreaterThanOrEqual(1);
+      for (const cert of item.certificates ?? []) {
+        expect(
+          existsSync(new URL(`../public${cert.image}`, import.meta.url)),
+        ).toBe(true);
+      }
+    }
     expect(experience.length).toBeGreaterThanOrEqual(1);
     expect(testimonials).toEqual([]);
     expect(projects).toHaveLength(5);
