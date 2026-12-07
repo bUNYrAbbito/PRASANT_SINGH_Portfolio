@@ -18,8 +18,8 @@ describe("Portfolio requirements", () => {
     expect(nextConfig.images?.unoptimized).toBe(true);
   });
 
-  it("centralizes Prasant Singh portfolio content in data files", () => {
-    expect(hero.name).toBe("PRASANT");
+  it("centralizes Prashant Singh portfolio content in data files", () => {
+    expect(hero.name).toBe("PRASHANT");
     expect(hero.stats).toEqual([
       { value: 1000, suffix: "+", label: "Users Impacted" },
       { value: 7, suffix: "+", label: "Projects Built" },
@@ -87,6 +87,9 @@ describe("Portfolio requirements", () => {
     expect(experience.length).toBeGreaterThanOrEqual(1);
     expect(testimonials).toEqual([]);
     expect(projects).toHaveLength(5);
+    for (const project of projects) {
+      expect(project.github).toMatch(/^https:\/\/github\.com\/bUNYrAbbito\//);
+    }
   });
 
   it("keeps visual defaults brutalist and unrounded", async () => {

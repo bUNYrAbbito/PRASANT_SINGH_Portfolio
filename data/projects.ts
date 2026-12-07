@@ -1,23 +1,30 @@
 export const projects = [
   {
-    name: "Financial News Sentiment Prediction",
-    desc: "NLP system for financial news sentiment classification built with BERT, FinBERT, and PyTorch, featuring end-to-end preprocessing, tokenization, training, and evaluation pipelines.",
+    name: "Financial News Sentiment Prediction (BERT)",
+    desc: "Deep learning NLP system using BERT and FinBERT to classify finance-related news headlines and tweets into Bearish, Bullish, and Neutral sentiment categories with end-to-end preprocessing, tokenization, training, and evaluation pipelines.",
+    github:
+      "https://github.com/bUNYrAbbito/Financial-News-Sentiment-Prediction-using-Deep-Learning-BERT",
   },
   {
-    name: "Real-Time Waste Detection System",
-    desc: "Computer-vision system built with YOLOv5 and PyTorch achieving 92% precision on 6,000+ annotated images; deployed on AWS for scalable real-time inference.",
+    name: "Doctor Ji — AI Medicine Assistant",
+    desc: "AI-powered medicine assistant built with TypeScript that extracts medicine information from uploaded prescriptions using OCR and provides structured medical insights.",
+    github: "https://github.com/bUNYrAbbito/Doctor-Ji-AI-Medicine-Assistant",
+  },
+  {
+    name: "Telangana PDS Analytics Dashboard",
+    desc: "Interactive analytics dashboard built with Python, Machine Learning, and Streamlit to analyze Fair Price Shop performance, detect anomalies, and visualize shop clusters using geospatial mapping.",
+    github: "https://github.com/bUNYrAbbito/Telangana-PDS-Analytics-Dashboard",
   },
   {
     name: "Medical Appointment No-Show Prediction & Demand Forecasting",
-    desc: "Predictive models built with preprocessing, feature engineering, classification, and demand forecasting to analyse key factors affecting patient attendance.",
+    desc: "End-to-end predictive analytics combining data preprocessing, EDA, binary classification, time-series demand forecasting, model evaluation, and a Streamlit application.",
+    github:
+      "https://github.com/bUNYrAbbito/Medical-Appointment-No-Show-Prediction-Demand-Forecasting",
   },
   {
-    name: "Bank Term Deposit Predictor & Marketing Campaign Analysis",
-    desc: "Classification pipeline with feature transformation, data cleaning, EDA, customer-behaviour analysis, and model evaluation.",
-  },
-  {
-    name: "GitHub Analytics & Dashboard Portfolio",
-    desc: "Collection of data analytics dashboards including the Telangana PDS Analytics Dashboard, Stock Dashboard, and Air Tracker Flight Analytics.",
-    github: "https://github.com/bUNYrAbbito",
+    name: "AI Fashion Outfit Recommendation System",
+    desc: "Python-based AI outfit recommendation system combining product metadata, product images, curated outfit combinations, user profiles, and natural language chat requests tailored to occasion, style, and preferences.",
+    github:
+      "https://github.com/bUNYrAbbito/AI-Fashion-Outfit-Recommendation-System",
   },
 ];

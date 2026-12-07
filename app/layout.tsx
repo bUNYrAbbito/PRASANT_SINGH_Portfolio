@@ -19,13 +19,13 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 const seoData = {
-  title: "Prasant Singh | Python Developer & AI/ML Engineer",
-  siteName: "Prasant Singh Portfolio",
-  author: "Prasant Singh",
+  title: "Prashant Singh | Python Developer & AI/ML Engineer",
+  siteName: "Prashant Singh Portfolio",
+  author: "Prashant Singh",
   description:
     "B.Tech (Artificial Intelligence) graduate and AI Intern at The Smart Bridge with hands-on experience in Python, SQL, REST API integration (Flask, FastAPI), NLP, Computer Vision, LLMs, and RAG.",
   keywords: [
-    "Prasant Singh",
+    "Prashant Singh",
     "bUNYrAbbito",
     "Python Developer",
     "AI ML Engineer",

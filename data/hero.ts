@@ -1,6 +1,6 @@
 export const hero = {
   greeting: "HI ALL,",
-  name: "PRASANT",
+  name: "PRASHANT",
   title: "Python Developer | SQL | API Integration | AI/ML",
   description:
     "Recent B.Tech (Artificial Intelligence) graduate with hands-on experience in Python, SQL, and REST API integration. Currently an Artificial Intelligence Intern at The Smart Bridge, building Python and API-based applications that connect machine learning and LLM models to real products.",

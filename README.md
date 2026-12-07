@@ -2,7 +2,7 @@
 
 ## Python Developer & AI/ML Engineer Portfolio built with Next.js, TypeScript, Tailwind CSS, and a brutalist terminal design system.
 
-This project is a single-page portfolio for **Prasant Singh**. It showcases skills, proficiency, education & training, work experience, selected AI/ML and data projects, and GitHub/contact details through a terminal-inspired interface.
+This project is a single-page portfolio for **Prashant Singh**. It showcases skills, proficiency, education & training, work experience, selected AI/ML and data projects, and GitHub/contact details through a terminal-inspired interface.
 
 ## Sections
 
@@ -81,8 +81,8 @@ Page sections are composed in `app/page.tsx`, and SEO metadata is configured in 
 
 ## Author
 
-**Prasant Singh**
+**Prashant Singh**
 
 - GitHub: [@bUNYrAbbito](https://github.com/bUNYrAbbito)
-- LinkedIn: [Prasant Singh](https://www.linkedin.com/in/prasant-singh-5383b4206)
+- LinkedIn: [Prashant Singh](https://www.linkedin.com/in/prasant-singh-5383b4206)
 - Email: [singhbunny116@gmail.com](mailto:singhbunny116@gmail.com)

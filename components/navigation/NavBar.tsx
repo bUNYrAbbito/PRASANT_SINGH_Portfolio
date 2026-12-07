@@ -40,7 +40,7 @@ export function NavBar() {
           href="#hero"
           className="font-mono text-lg font-bold tracking-wider text-terminal-text"
         >
-          <span className="text-terminal-signal">&gt;</span> PRASANT_SINGH
+          <span className="text-terminal-signal">&gt;</span> PRASHANT_SINGH
         </a>
         <div className="hidden items-center gap-3 md:flex">
           {navLinks.map(({ href, label, icon }) => (
