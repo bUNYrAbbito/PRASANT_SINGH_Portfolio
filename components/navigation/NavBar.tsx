@@ -2,9 +2,10 @@
 
 import { useEffect, useState } from "react";
 import { Icon } from "@iconify/react";
-import { Menu, X } from "lucide-react";
+import { Download, Menu, X } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { hero } from "@/data/hero";
 import { socialLinks } from "@/data/social";
 
 const navLinks = [
@@ -55,6 +56,12 @@ export function NavBar() {
               <Icon icon={icon} width={18} height={18} aria-hidden />
             </a>
           ))}
+          <Button asChild variant="ghost">
+            <a href={hero.resumePdf} download="Prashant_Singh_Resume.pdf">
+              <Download size={14} aria-hidden />
+              <span>[ RESUME ]</span>
+            </a>
+          </Button>
           <Button asChild variant="outline">
             <a href={socialLinks.email}>[ CONTACT ]</a>
           </Button>
@@ -72,23 +79,39 @@ export function NavBar() {
       {open ? (
         <div className="border-b border-terminal-border bg-terminal-surface md:hidden">
           {[
-            ...navLinks,
-            { href: socialLinks.email, label: "CONTACT", icon: "mdi:email-outline" },
-          ].map(
-            ({ href, label, icon }) => (
-              <a
-                key={label}
-                href={href}
-                target={href.startsWith("mailto:") ? undefined : "_blank"}
-                rel={href.startsWith("mailto:") ? undefined : "noreferrer"}
-                className="flex items-center justify-between border-b border-terminal-border px-6 py-4 font-mono text-xs text-terminal-dim"
-                onClick={() => setOpen(false)}
-              >
-                <span>{label}</span>
-                <Icon icon={icon} width={16} height={16} aria-hidden />
-              </a>
-            ),
-          )}
+            ...navLinks.map((item) => ({ ...item, download: undefined })),
+            {
+              href: hero.resumePdf,
+              label: "RESUME",
+              icon: "mdi:file-download-outline",
+              download: "Prashant_Singh_Resume.pdf",
+            },
+            {
+              href: socialLinks.email,
+              label: "CONTACT",
+              icon: "mdi:email-outline",
+              download: undefined,
+            },
+          ].map(({ href, label, icon, download }) => (
+            <a
+              key={label}
+              href={href}
+              download={download}
+              target={
+                href.startsWith("mailto:") || download ? undefined : "_blank"
+              }
+              rel={
+                href.startsWith("mailto:") || download
+                  ? undefined
+                  : "noreferrer"
+              }
+              className="flex items-center justify-between border-b border-terminal-border px-6 py-4 font-mono text-xs text-terminal-dim"
+              onClick={() => setOpen(false)}
+            >
+              <span>{label}</span>
+              <Icon icon={icon} width={16} height={16} aria-hidden />
+            </a>
+          ))}
         </div>
       ) : null}
     </header>

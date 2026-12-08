@@ -86,10 +86,14 @@ describe("Portfolio requirements", () => {
     }
     expect(experience.length).toBeGreaterThanOrEqual(1);
     expect(testimonials).toEqual([]);
-    expect(projects).toHaveLength(5);
+    expect(projects).toHaveLength(6);
     for (const project of projects) {
       expect(project.github).toMatch(/^https:\/\/github\.com\/bUNYrAbbito\//);
     }
+    expect(projects[5]).toMatchObject({
+      github: "https://github.com/bUNYrAbbito/TripoGo_",
+      link: "https://tripo-8l7we94ad-bunyrabbitos-projects.vercel.app/listing",
+    });
   });
 
   it("keeps visual defaults brutalist and unrounded", async () => {
@@ -237,6 +241,39 @@ describe("Portfolio requirements", () => {
           new URL(`../public${item.companyLogo}`, import.meta.url),
         ),
       ).toBe(true);
+    }
+  });
+
+  it("provides a generated ATS-friendly resume PDF and download links", async () => {
+    expect(hero.resumePdf).toBe("/Prashant_Singh_Resume.pdf");
+    expect(
+      existsSync(new URL(`../public${hero.resumePdf}`, import.meta.url)),
+    ).toBe(true);
+
+    const [heroSource, navSource, contactSource] = await Promise.all([
+      import("node:fs/promises").then((fs) =>
+        fs.readFile(
+          new URL("../components/sections/HeroSection.tsx", import.meta.url),
+          "utf8",
+        ),
+      ),
+      import("node:fs/promises").then((fs) =>
+        fs.readFile(
+          new URL("../components/navigation/NavBar.tsx", import.meta.url),
+          "utf8",
+        ),
+      ),
+      import("node:fs/promises").then((fs) =>
+        fs.readFile(
+          new URL("../components/sections/ContactSection.tsx", import.meta.url),
+          "utf8",
+        ),
+      ),
+    ]);
+
+    for (const source of [heroSource, navSource, contactSource]) {
+      expect(source).toContain("hero.resumePdf");
+      expect(source).toContain('download="Prashant_Singh_Resume.pdf"');
     }
   });
 });

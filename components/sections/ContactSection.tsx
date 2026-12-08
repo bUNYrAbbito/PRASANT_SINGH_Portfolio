@@ -1,7 +1,9 @@
 import Image from "next/image";
+import { Download } from "lucide-react";
 
 import { SectionLabel } from "@/components/primitives/SectionLabel";
 import { SocialLink } from "@/components/primitives/SocialLink";
+import { hero } from "@/data/hero";
 import { socialLinks } from "@/data/social";
 
 export interface GithubProfile {
@@ -65,14 +67,22 @@ export function ContactSection({ github }: ContactSectionProps) {
 							label="EMAIL"
 							showLabel
 						/>
+						<a
+							href={hero.resumePdf}
+							download="Prashant_Singh_Resume.pdf"
+							className="inline-flex h-9 items-center gap-2 border border-terminal-signal px-3 font-mono text-xs uppercase tracking-widest text-terminal-signal transition-colors duration-200 hover:bg-terminal-signal hover:text-terminal-bg"
+						>
+							<Download size={14} aria-hidden />
+							<span>RESUME</span>
+						</a>
 					</div>
 				</div>
-				<div className="relative mx-auto aspect-square w-40 shrink-0 overflow-hidden border border-terminal-border bg-terminal-surface sm:w-48 md:ml-auto md:mr-0 md:w-56 lg:w-64">
+				<div className="relative mx-auto aspect-square w-40 shrink-0 overflow-hidden border-b border-terminal-signal bg-transparent sm:w-48 md:ml-auto md:mr-0 md:w-56 lg:w-64">
 					<Image
-						src={github.avatar_url}
+						src="/img/avatar-prashant.png"
 						alt={`${github.login} avatar`}
 						fill
-						className="object-cover"
+						className="object-contain object-bottom"
 						sizes="(min-width: 1024px) 256px, (min-width: 768px) 224px, (min-width: 640px) 192px, 160px"
 					/>
 				</div>

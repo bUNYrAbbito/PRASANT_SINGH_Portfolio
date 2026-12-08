@@ -1,5 +1,7 @@
 "use client";
 
+import { Download } from "lucide-react";
+
 import { Button } from "@/components/ui/button";
 import { ParticlesBackground } from "@/components/primitives/ParticlesBackground";
 import { SocialLink } from "@/components/primitives/SocialLink";
@@ -57,6 +59,12 @@ export function HeroSection() {
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-4">
           <Button asChild>
+            <a href={hero.resumePdf} download="Prashant_Singh_Resume.pdf">
+              <Download size={14} aria-hidden />
+              <span>{hero.resumeDownloadLabel}</span>
+            </a>
+          </Button>
+          <Button asChild variant="ghost">
             <a href={hero.resumeLink}>{hero.ctaLabel}</a>
           </Button>
           <SocialLink href={socialLinks.github} icon="mdi:github" label="GitHub" />

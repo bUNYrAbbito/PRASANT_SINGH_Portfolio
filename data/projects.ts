@@ -27,4 +27,10 @@ export const projects = [
     github:
       "https://github.com/bUNYrAbbito/AI-Fashion-Outfit-Recommendation-System",
   },
+  {
+    name: "TripoGo — Travel Listings & Reviews Platform",
+    desc: "Full-stack travel listings web application built with Node.js, Express.js, Supabase PostgreSQL and Storage, and EJS, enabling destination management, user reviews and ratings, and authentication supporting 1,000+ user logins.",
+    github: "https://github.com/bUNYrAbbito/TripoGo_",
+    link: "https://tripo-8l7we94ad-bunyrabbitos-projects.vercel.app/listing",
+  },
 ];
