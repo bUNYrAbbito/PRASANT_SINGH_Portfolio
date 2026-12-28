@@ -86,7 +86,7 @@ describe("Portfolio requirements", () => {
     }
     expect(experience.length).toBeGreaterThanOrEqual(1);
     expect(testimonials).toEqual([]);
-    expect(projects).toHaveLength(6);
+    expect(projects).toHaveLength(8);
     for (const project of projects) {
       expect(project.github).toMatch(/^https:\/\/github\.com\/bUNYrAbbito\//);
     }
@@ -94,6 +94,10 @@ describe("Portfolio requirements", () => {
       github: "https://github.com/bUNYrAbbito/TripoGo_",
       link: "https://tripo-8l7we94ad-bunyrabbitos-projects.vercel.app/listing",
     });
+    expect(projects.slice(6).map((project) => project.github)).toEqual([
+      "https://github.com/bUNYrAbbito/VisionIQ-AI",
+      "https://github.com/bUNYrAbbito/Company-AI-Assistant--",
+    ]);
   });
 
   it("keeps visual defaults brutalist and unrounded", async () => {

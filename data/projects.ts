@@ -33,4 +33,14 @@ export const projects = [
     github: "https://github.com/bUNYrAbbito/TripoGo_",
     link: "https://tripo-8l7we94ad-bunyrabbitos-projects.vercel.app/listing",
   },
+  {
+    name: "VisionIQ AI — Multimodal Computer Vision & Report Studio",
+    desc: "End-to-end multimodal computer vision app built with Python, Streamlit, and ONNX Runtime (CLIP), featuring zero-shot classification across 142 labels, multi-image OCR scan studio, FAISS visual similarity search, optional Gemini/Ollama AI, and English/Hindi/Hinglish PDF, JSON, and CSV exports.",
+    github: "https://github.com/bUNYrAbbito/VisionIQ-AI",
+  },
+  {
+    name: "Company AI Assistant — Bilingual RAG Knowledge Base",
+    desc: "Multi-company RAG assistant supporting English and Hindi queries over team documents, built with Python, Streamlit, Groq (GPT-OSS 20B), SentenceTransformers, ChromaDB, and SQLite with isolated company accounts, knowledge bases, and assistant settings.",
+    github: "https://github.com/bUNYrAbbito/Company-AI-Assistant--",
+  },
 ];
