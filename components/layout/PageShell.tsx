@@ -1,3 +1,4 @@
+import { NewYearFireworks } from "@/components/primitives/NewYearFireworks";
 import { ScanlineOverlay } from "@/components/primitives/ScanlineOverlay";
 
 interface PageShellProps {
@@ -9,6 +10,7 @@ export function PageShell({ children, showScanlines = true }: PageShellProps) {
   return (
     <div className="grid-overlay relative min-h-screen bg-terminal-bg">
       {showScanlines && <ScanlineOverlay />}
+      <NewYearFireworks />
       <div className="relative z-10 mx-auto max-w-[1400px]">{children}</div>
     </div>
   );

@@ -280,4 +280,15 @@ describe("Portfolio requirements", () => {
       expect(source).toContain('download="Prashant_Singh_Resume.pdf"');
     }
   });
+
+  it("includes the New Year fireworks event in the page shell", async () => {
+    const shellSource = await import("node:fs/promises").then((fs) =>
+      fs.readFile(
+        new URL("../components/layout/PageShell.tsx", import.meta.url),
+        "utf8",
+      ),
+    );
+
+    expect(shellSource).toContain("NewYearFireworks");
+  });
 });
